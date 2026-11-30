@@ -25,13 +25,41 @@ Upload a chapter, lecture or lab and ask Claude to explain it, summarize it, or 
 
 It can also make an **exam pack** (T/F, MCQ, matching questions with an answer key) on request.
 
+#### Screenshots
+
+These come from a sample lesson on stacks built with the skill's engine: [`examples/stacks-demo-lesson.html`](examples/stacks-demo-lesson.html). Download it and open it in a browser to try it.
+
+**Concept slides:** one idea per slide, with a definition box and a separate example.
+
+![Concept slide](images/01-concept.png)
+
+**Step-through examples:** press Step to walk through an algorithm one move at a time, with a "why" note for each step.
+
+![Step-through player showing push and pop on a stack](images/02-step-through.png)
+
+**Quick checks:** exam-style questions every few slides, with instant feedback and the reason for the right answer.
+
+![Quick check with feedback](images/03-quick-check.png)
+
+**Finish slide:** your score, the questions to review, the key points and the textbook reading.
+
+![Finish slide with score and key points](images/04-finish.png)
+
+**Phone and dark mode:** made for studying on a phone or iPad.
+
+<img src="images/05-phone-dark.png" alt="Lesson on a phone in dark mode" width="300">
+
 ## Folder structure
 
 ```
 Skills/
 ├── README.md
-└── Study Skills/
-    └── course-lesson-slides-skill.md
+├── Study Skills/
+│   └── course-lesson-slides-skill.md
+├── examples/
+│   └── stacks-demo-lesson.html
+└── images/
+    └── screenshots used in this README
 ```
 
 ## How to use
